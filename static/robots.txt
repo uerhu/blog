@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+sitemap: https://blog.uerhu.com/sitemap.xml
