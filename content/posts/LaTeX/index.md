@@ -201,12 +201,12 @@ $$
 可以使用 `\matrix` 来创建不同括号的矩阵
 
 ```latex
-\left\[
+\left[
 \begin{matrix}
 1 & 2 & 3\\
 a & b & c
 \end{matrix}
-\right\)
+\right)
 ```
 
 $$
@@ -228,51 +228,37 @@ $$
 \end{smallmatrix}
 \right)
 ```
-使用 `smallmatrix`：
+使用 `smallmatrix`： \( \left(\begin{smallmatrix} a & b\\ c & d \end{smallmatrix} \right) \)
 
-\(
-\left(
-\begin{smallmatrix}
-  a & b\\ 
-  c & d
-\end{smallmatrix}
-\right)
-\)
-
-未使用 `smallmatrix`：
-
-\(
-\begin{pmatrix}
-  a & b\\ 
-  c & d
-\end{pmatrix}
-\)
+未使用 `smallmatrix`：\( \begin{pmatrix} a & b\\ c & d \end{pmatrix} \)
 
 矩阵中经常使用到省略号
 
 |          |              |
 |----------|--------------|
-| `\cdots` | \( \cdots \) ||
+| `\cdots` | \( \cdots \) |
 | `\vdots` | \( \vdots \) |
 | `\ddots` | \( \ddots \) |
 | `\ldots` | \( \ldots \) |
 
 ```latex
-A = 
-\begin{bmatrix}
-  a & b\\ 
-  c & d
-\end{bmatrix}
-```
-
-$$
 E = 
-\begin{bmatrix}
+\begin{pmatrix}
 1 & 0 & \cdots & 0\\
 0 & 1 & \cdots & 0\\
 \vdots & \vdots & \ddots & \vdots\\
 0 & 0 & \cdots & 1
-\end{bmatrix}_{n \times n}
+\end{pmatrix}_{n \times n}
+```
+
+$$
+E = 
+\begin{pmatrix}
+1 & 0 & \cdots & 0\\
+0 & 1 & \cdots & 0\\
+\vdots & \vdots & \ddots & \vdots\\
+0 & 0 & \cdots & 1
+\end{pmatrix}_{n \times n}
 $$
 
 `\cdots` 为居中省略号，`\ldots` 为底部省略号，`\vdots` 为垂直省略号。
@@ -299,6 +285,12 @@ $$
 \frac{a}{b}
 $$
 
+### 连分数
+
+$$
+\frac{3}{2+ \frac{1}{2}}
+$$
+
 ## 二项式
 
 二项式系数位于 `amsmath` 宏包中。
@@ -318,7 +310,7 @@ $$
 `\text` 位于 `amsmath` 宏包。
 
 ```latex
-g = 9.8 \text{ m/s}^2 \\
+g = 9.8\,\mathrm{m/s^2} \\
 (-1)^n = 1 \text{ when } n \text{ is even}
 ```
 
@@ -328,3 +320,4 @@ g = 9.8\,\mathrm{m/s^2} \\
 $$
 
 使用 `\mathrm` 时仍处于数学模式，而使用 `\text` 时会进入文本模式。
+

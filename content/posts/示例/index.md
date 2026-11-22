@@ -92,7 +92,7 @@ a<sup>n</sup>+b<sup>n</sup>=c<sup>n</sup>(n>2, \( n\in \mathbb{Z} \) )<br>
 
 别按<kbd>CTRL</kbd>+<kbd>W</kbd>
 
-<mark>**P=NP?**</mark>
+<mark>**P=NP!**</mark>
 
 ## 数学符号
 
@@ -100,8 +100,14 @@ a<sup>n</sup>+b<sup>n</sup>=c<sup>n</sup>(n>2, \( n\in \mathbb{Z} \) )<br>
 
 \( \lim_{x \to 0} \frac{x}{\sin x}=1 \)
 
+黎曼定理：
+
 $$
-\lim_{x \to 0} \frac{x}{\sin x}=\lim_{x \to 0} \frac{1}{\cos x}=1
+\boxed{\;
+\zeta(\rho)=0,\ \rho\notin -2\mathbb N^+
+\ \Longrightarrow\
+\Re(\rho)=\frac12
+\;}
 $$
 
 ## 表格
