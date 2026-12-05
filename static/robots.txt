@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-sitemap: https://blog.uerhu.com/sitemap.xml
+sitemap: https://blog.uerhu.cn/sitemap.xml
